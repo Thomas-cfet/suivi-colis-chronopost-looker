@@ -1,0 +1,41 @@
+Produit,Numéro de série,Pays d'origine,Numéro de suivi,Transporteur,Statut FedEx,Dernier scan FedEx,Lieu du dernier scan,Dernier événement,Mis à jour le,Action requise
+Veste coupe-vent,SN-DEMO-1000,Portugal,534439589175,FedEx,Livré,2026-12-11 20:02,"Memphis, US",Votre colis a été livré,2026-12-15 09:02,
+Short de running,SN-DEMO-1001,États-Unis,334107653877,FedEx,Livré,2026-12-15 03:02,"Lyon, FR",Votre colis a été livré,2026-12-15 09:02,
+Veste coupe-vent,SN-DEMO-1002,Vietnam,705979998169,FedEx,Livré,2026-12-13 01:02,"Memphis, US",Votre colis a été livré,2026-12-15 09:02,
+Veste coupe-vent,SN-DEMO-1003,Vietnam,XZ773701293FR,Chronopost,Introuvable,,,,2026-12-15 09:02,Numéro inconnu : vérifier le numéro
+T-shirt technique,SN-DEMO-1004,Japon,XA337384804FR,Chronopost,En route,2026-12-15 02:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Collant long,SN-DEMO-1005,Vietnam,231171247084,FedEx,Livré,2026-12-12 06:02,"Paris CDG, FR",Votre colis a été livré,2026-12-15 09:02,
+Casquette,SN-DEMO-1006,Portugal,802532973417,FedEx,Livré,2026-12-14 07:02,"Memphis, US",Votre colis a été livré,2026-12-15 09:02,
+Chaussettes,SN-DEMO-1007,Japon,325996925361,FedEx,En route,2026-12-12 16:02,"Lyon, FR",Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Débardeur,SN-DEMO-1008,Italie,XW488246102FR,Chronopost,En route,2026-12-13 17:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Collant long,SN-DEMO-1009,Vietnam,XB187891151FR,Chronopost,En route,2026-12-12 06:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Collant long,SN-DEMO-1010,Vietnam,900339133901,FedEx,En route,2026-12-12 22:02,"Memphis, US",Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Casquette,SN-DEMO-1011,Italie,282184450280,FedEx,Livré,2026-12-11 07:02,"Lyon, FR",Votre colis a été livré,2026-12-15 09:02,
+Casquette,SN-DEMO-1012,Japon,838571248116,FedEx,Livré,2026-12-14 22:02,"Liège, BE",Votre colis a été livré,2026-12-15 09:02,
+Short de running,SN-DEMO-1013,Portugal,XY955656247FR,Chronopost,En route,2026-12-12 21:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Short de running,SN-DEMO-1014,Portugal,XW848443217FR,Chronopost,Introuvable,,,,2026-12-15 09:02,Numéro inconnu : vérifier le numéro
+Sweat à capuche,SN-DEMO-1015,Japon,809999357387,FedEx,En route,2026-12-12 06:02,"Lyon, FR",Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Casquette,SN-DEMO-1016,Italie,122965212733,FedEx,Échec de livraison,2026-12-12 20:02,"Memphis, US","Destinataire absent, colis en attente de retrait",2026-12-15 09:02,En attente de retrait : prévenir le destinataire
+T-shirt technique,SN-DEMO-1017,Turquie,942750785275,FedEx,En route,2026-12-13 19:02,"Paris CDG, FR",Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Sweat à capuche,SN-DEMO-1018,États-Unis,XW186523513FR,Chronopost,Livré,2026-12-14 10:02,,Votre colis a été livré,2026-12-15 09:02,
+Collant long,SN-DEMO-1019,Turquie,XB979695030FR,Chronopost,En route,2026-12-13 00:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Chaussettes,SN-DEMO-1020,Italie,848865219904,FedEx,Livré,2026-12-10 14:02,"Paris CDG, FR",Votre colis a été livré,2026-12-15 09:02,
+Débardeur,SN-DEMO-1021,Portugal,354052892093,FedEx,Livré,2026-12-11 19:02,"Lyon, FR",Votre colis a été livré,2026-12-15 09:02,
+Veste coupe-vent,SN-DEMO-1022,Italie,388545965519,FedEx,Bloqué en douane,2026-12-13 19:02,"Lyon, FR",Votre colis est retenu en douane,2026-12-15 09:02,Retenu en douane : contacter le transporteur
+T-shirt technique,SN-DEMO-1023,Turquie,XY708104260FR,Chronopost,En route,2026-12-13 15:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Veste coupe-vent,SN-DEMO-1024,États-Unis,XY803264880FR,Chronopost,Échec de livraison,2026-12-11 17:02,,"Destinataire absent, colis en attente de retrait",2026-12-15 09:02,En attente de retrait : prévenir le destinataire
+Chaussettes,SN-DEMO-1025,États-Unis,851080315027,FedEx,Échec de livraison,2026-12-11 01:02,"Lyon, FR","Destinataire absent, colis en attente de retrait",2026-12-15 09:02,En attente de retrait : prévenir le destinataire
+Veste coupe-vent,SN-DEMO-1026,Italie,797852826716,FedEx,Livré,2026-12-13 04:02,"Memphis, US",Votre colis a été livré,2026-12-15 09:02,
+Short de running,SN-DEMO-1027,Japon,277986137137,FedEx,Introuvable,,,,2026-12-15 09:02,Numéro inconnu : vérifier le numéro
+T-shirt technique,SN-DEMO-1028,Vietnam,XA100250482FR,Chronopost,En route,2026-12-12 07:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Short de running,SN-DEMO-1029,Italie,XC758995368FR,Chronopost,Livré,2026-12-15 04:02,,Votre colis a été livré,2026-12-15 09:02,
+Casquette,SN-DEMO-1030,Vietnam,796422721437,FedEx,En route,2026-12-13 23:02,"Liège, BE",Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Sweat à capuche,SN-DEMO-1031,Japon,615300826019,FedEx,En route,2026-12-12 18:02,"Memphis, US",Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Collant long,SN-DEMO-1032,États-Unis,476881979733,FedEx,Livré,2026-12-11 09:02,"Paris CDG, FR",Votre colis a été livré,2026-12-15 09:02,
+T-shirt technique,SN-DEMO-1033,Turquie,XB667212062FR,Chronopost,En route,2026-12-13 09:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Collant long,SN-DEMO-1034,Turquie,XA914049802FR,Chronopost,En route,2026-12-12 12:02,,Votre colis est en cours d'acheminement,2026-12-15 09:02,
+T-shirt technique,SN-DEMO-1035,Japon,668057164296,FedEx,Échec de livraison,2026-12-13 09:02,"Paris CDG, FR","Destinataire absent, colis en attente de retrait",2026-12-15 09:02,En attente de retrait : prévenir le destinataire
+Débardeur,SN-DEMO-1036,Vietnam,653101829152,FedEx,En route,2026-12-13 13:02,"Paris CDG, FR",Votre colis est en cours d'acheminement,2026-12-15 09:02,
+Débardeur,SN-DEMO-1037,Italie,541601377431,FedEx,Bloqué en douane,2026-12-11 09:02,"Lyon, FR",Votre colis est retenu en douane,2026-12-15 09:02,Retenu en douane : contacter le transporteur
+Collant long,SN-DEMO-1038,États-Unis,XA129997207FR,Chronopost,Livré,2026-12-11 02:02,,Votre colis a été livré,2026-12-15 09:02,
+Sweat à capuche,SN-DEMO-1039,Turquie,XZ749763082FR,Chronopost,Livré,2026-12-13 11:02,,Votre colis a été livré,2026-12-15 09:02,
