@@ -1,0 +1,9 @@
+# Pas de clés ni de données réelles
+.env*
+*secret*
+*credentials*
+*.key
+fiche_reelle*
+export_*.csv
+.clasp.json
+.clasprc.json
